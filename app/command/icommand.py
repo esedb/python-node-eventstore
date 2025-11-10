@@ -1,0 +1,2 @@
+class ICommand(object):
+    pass
